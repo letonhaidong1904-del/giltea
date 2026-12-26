@@ -1,4 +1,4 @@
-var C="giltea-v1";
+var C="giltea-v5";
 var FILES=["./","./index.html","./icon.png"];
 self.addEventListener("install",function(e){
   self.skipWaiting();
